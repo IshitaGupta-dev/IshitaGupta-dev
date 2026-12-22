@@ -159,8 +159,7 @@ I enjoy building responsive user interfaces, designing efficient APIs, developin
 
 ### 📊 Contribution Activity
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=IshitaGupta-dev&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
-
+[![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=IshitaGupta-dev&theme=tokyo-night)](https://github.com/IshitaGupta-dev)
 ### 🔥 GitHub Streak
 
 <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=IshitaGupta-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
